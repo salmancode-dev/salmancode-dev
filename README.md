@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**salmancode-dev/salmancode-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Salman Imran</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">MERN Stack Developer | Building Modern Web Applications</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about building responsive, scalable, and user-friendly web applications.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 💻 I'm a Web Developer focused on Full-Stack Development.
+- ⚛️ Experienced in React.js and modern frontend development.
+- 🌱 Currently strengthening my backend skills with Node.js, Express.js, and MongoDB.
+- 🚀 Interested in building real-world applications and solving practical problems.
+- 🎯 My goal is to become a skilled Full-Stack MERN Developer.
+
+### 🛠️ Tech Stack
+
+**Frontend**
+- HTML5, CSS3, JavaScript
+- React.js, Tailwind CSS
+- Redux Toolkit
+
+**Backend**
+- Node.js, Express.js
+- MongoDB, Mongoose
+- REST APIs
+
+**Tools**
+- Git, GitHub
+- Postman
+- VS Code
+
+### 🌐 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/salman-imran-1818sz
+- Portfolio: https://salman-webdev.netlify.app/
+
+---
+
+<p align="center">
+  <b>Always Learning. Always Building. Always Improving.</b>
+</p>
