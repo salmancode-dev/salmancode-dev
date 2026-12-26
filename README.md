@@ -134,7 +134,7 @@ Responsive single-page application with animations.
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://salman-webdev.netlify.app/">
+<a href="https://salman-portfolio-beige.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
