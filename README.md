@@ -4,8 +4,13 @@
 - Frontend Developer at demeta
 - BSCS student at Virtual University of Pakistan
 
-## Tech stack
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github" alt="Tech stack" />
+
+### 💻 Languages & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,nodejs,express,mongodb,mysql,git,github,vscode,postman" />
+</p>
+
 
 ## Connect
 [LinkedIn](https://linkedin.com/in/salman-imran-dev)
