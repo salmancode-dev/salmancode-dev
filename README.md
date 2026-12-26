@@ -1,46 +1,11 @@
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Frontend+Developer;React+%2B+Tailwind+CSS;Building+client-facing+web+apps" alt="Frontend Developer" />
 
-<h1 align="center">Hi 👋, I'm Salman Imran</h1>
+## About me
+- Frontend Developer at demeta
+- BSCS student at Virtual University of Pakistan
 
-<h3 align="center">MERN Stack Developer | Building Modern Web Applications</h3>
+## Tech stack
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github" alt="Tech stack" />
 
-<p align="center">
-  Passionate about building responsive, scalable, and user-friendly web applications.
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 💻 I'm a Web Developer focused on Full-Stack Development.
-- ⚛️ Experienced in React.js and modern frontend development.
-- 🌱 Currently strengthening my backend skills with Node.js, Express.js, and MongoDB.
-- 🚀 Interested in building real-world applications and solving practical problems.
-- 🎯 My goal is to become a skilled Full-Stack MERN Developer.
-
-### 🛠️ Tech Stack
-
-**Frontend**
-- HTML5, CSS3, JavaScript
-- React.js, Tailwind CSS
-- Redux Toolkit
-
-**Backend**
-- Node.js, Express.js
-- MongoDB, Mongoose
-- REST APIs
-
-**Tools**
-- Git, GitHub
-- Postman
-- VS Code
-
-### 🌐 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/salman-imran-1818sz
-- Portfolio: https://salman-webdev.netlify.app/
-
----
-
-<p align="center">
-  <b>Always Learning. Always Building. Always Improving.</b>
-</p>
+## Connect
+[LinkedIn](https://linkedin.com/in/salman-imran-dev)
