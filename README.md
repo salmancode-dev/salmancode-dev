@@ -8,7 +8,6 @@
 
 <h1 align="center">Hi 👋, I'm Salman Imran</h1>
  <h3 align="center">MERN Stack Developer | Building Modern Web Applications</h3>
- <img align="center" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=MERN+Stack+Developer;React+%2B+Nodejs+Expressjs;Building+client-facing+web+apps" alt="Frontend Developer" />
 
 
 <p align="center">
